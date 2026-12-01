@@ -9,7 +9,7 @@
   <br />
 
 <div align="center">
-  <img src="static/md/kintaro.png" width="120" height="120" />
+  <img src="readme-assets/readme-logo.png" width="120" height="120" />
   <br />
   <br />
 
@@ -57,7 +57,21 @@ Her şey kendi bilgisayarınızda çalışır, yani dosyalarınız hiçbir çevr
 
 ## <a id="tech"></a> 🛠️ Teknolojiler
 
-`Python` · `Flask` · `Pillow` · `MoviePy` · `FFmpeg` · `yt-dlp` · `Bootstrap` · `jQuery` · `JavaScript` · `Font Awesome`
+### Frontend
+
+- `Bootstrap`: sayfa düzeni ve bileşenler
+- `jQuery`: Bootstrap betikleri için gerekli
+- `JavaScript`: sürükle bırak yükleme ve form işlemleri
+- `Font Awesome`: simgeler
+
+### Backend
+
+- `Python`: uygulama dili
+- `Flask`: web sunucusu ve yönlendirme
+- `Pillow`: görsel dönüştürme ve sıkıştırma
+- `MoviePy`: video ve ses işleme
+- `FFmpeg`: video ve ses kodlama
+- `yt-dlp`: video indirme
 
 ## <a id="setup"></a> 🚀 Kurulum
 
@@ -111,15 +125,15 @@ Her aracın kendi klasör çifti vardır:
 
 ## <a id="gallery"></a> 🖼️ Galeri
 
-<img src="static/md/20260225135733123_oy5b0wg0.jpg" />
+<img src="readme-assets/gallery/01.jpg" />
 
-<img src="static/md/20260225135733185_8a8gwrdh.jpg" />
+<img src="readme-assets/gallery/02.jpg" />
 
-<img src="static/md/20260225135733250_is51xyvr.jpg" />
+<img src="readme-assets/gallery/03.jpg" />
 
-<img src="static/md/20260225135733315_atlvossg.jpg" />
+<img src="readme-assets/gallery/04.jpg" />
 
-<img src="static/md/20260225135733381_fg9mow1p.jpg" />
+<img src="readme-assets/gallery/05.jpg" />
 
 ## <a id="license"></a> 📄 Lisans
 
@@ -128,5 +142,5 @@ Bu proje MIT Lisansı altında lisanslanmıştır. Detaylar için [LICENSE](LICE
 #
 
 <p align="center">
-  <sub>❤️ Developed by "Mustafa TAŞAL" (kintaro)</sub>
+  <sub>❤️ Mustafa TAŞAL (kintaro)</sub>
 </p>
